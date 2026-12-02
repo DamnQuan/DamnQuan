@@ -67,26 +67,26 @@
 <tr><td>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-252%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-205%20hrs%2012%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                34 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
-🌆 Daytime                186 commits         ██████░░░░░░░░░░░░░░░░░░░   25.38 % 
-🌃 Evening                399 commits         ██████████████░░░░░░░░░░░   54.43 % 
-🌙 Night                  114 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
+🌞 Morning                30 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+🌆 Daytime                152 commits         ███████░░░░░░░░░░░░░░░░░░   28.46 % 
+🌃 Evening                280 commits         █████████████░░░░░░░░░░░░   52.43 % 
+🌙 Night                  72 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
 ```
-📅 **I'm Most Productive on Sunday** 
+📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   157 commits         █████░░░░░░░░░░░░░░░░░░░░   21.42 % 
-Tuesday                  57 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
-Wednesday                58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
-Thursday                 55 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-Friday                   71 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.69 % 
-Saturday                 142 commits         █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
-Sunday                   193 commits         ███████░░░░░░░░░░░░░░░░░░   26.33 % 
+Monday                   125 commits         ██████░░░░░░░░░░░░░░░░░░░   23.41 % 
+Tuesday                  31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+Wednesday                57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Thursday                 53 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+Friday                   66 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
+Saturday                 90 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.85 % 
+Sunday                   112 commits         █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
 ```
 
 
@@ -96,50 +96,48 @@ Sunday                   193 commits         ███████░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
-Python                   3 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
-C#                       3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-Swift                    2 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-Markdown                 1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Markdown                 2 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Other                    2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+Go                       1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
+Python                   1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.16 % 
+Swift                    1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 36 mins      ████████████████░░░░░░░░░   63.77 % 
-ZCode                    4 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   24.17 % 
-Opencode Cli             1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
-OpenCode                 32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+VS Code                  8 hrs 12 mins       ████████████████░░░░░░░░░   63.41 % 
+ZCode                    4 hrs 44 mins       █████████░░░░░░░░░░░░░░░░   36.59 % 
 
 💻 Operating System: 
-Windows                  18 hrs 11 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 42 mins (97.3%)
+⏱ AI Coding Time: 12 hrs 23 mins (95.76%)
 
-✍️ 17,192 lines written by AI, 15 lines written by hand (99.91% AI-written)
+✍️ 9,330 lines written by AI, 20 lines written by hand (99.79% AI-written)
 
-🔤 14,212,596 Input Tokens, 1,929,431 Output Tokens
+🔤 12,616,582 Input Tokens, 1,129,083 Output Tokens
 
-💵 $2088.86 Estimated AI Cost This Week
+💵 $857.97 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 209 AI Prompts
+🧠 51 AI Sessions, 223 AI Prompts
 
-GLM                      10,708 lines        ████████████████░░░░░░░░░   62.20 % 
-Vscode                   5,862 lines         █████████░░░░░░░░░░░░░░░░   34.05 % 
-ZCode                    504 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
-DeepSeek                 142 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
-Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+ZCode                    4,181 lines         ███████████░░░░░░░░░░░░░░   44.81 % 
+GLM                      3,810 lines         ██████████░░░░░░░░░░░░░░░   40.84 % 
+Vscode                   1,212 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
+MiMo                     87 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+K                        40 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.91% of written lines came from AI
-📄 Detailed Prompter — average 927 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.09% of changed lines were hand-edited
+🤖 AI-Driven — 99.79% of written lines came from AI
+📝 Concise Prompter — average 317 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.74% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/12/2026 15:47:50 UTC
+ Last Updated on 14/11/2026 06:02:23 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
@@ -218,9 +216,10 @@ QQ交流群：435624385
 <div><img src="https://github-profile-trophy.vercel.app/?username=DamnQuan&theme=gruvbox&row=1&column=7&no-frame=true&no-bg=true" /><br/></div>
 -->
 
-<!-- GitHub 数据统计 -->
+<!-- GitHub 数据统计 (github-readme-stats public instance is down with 502; equivalents live in github-metrics.svg and languages.indepth.svg. Uncomment when it recovers)
 <img height="137px" src="https://github-readme-stats.vercel.app/api?username=DamnQuan&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" />
 <img height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DamnQuan&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /><br>
+-->
 
 <!-- Wakatime Graph WakaTime 图表 -->
 <table>
