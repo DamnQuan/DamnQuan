@@ -21,7 +21,9 @@
     <!-- visitor -->
     <img src="https://komarev.com/ghpvc/?username=DamnQuan&label=Views&color=orange&style=flat" alt="访问量统计" />&emsp;
     <!-- wakatime -->    
-    <a href="https://wakatime.com/@d9c72e40-0ed0-43d6-b9db-5312ab7bf6b2"><img src="https://wakatime.com/badge/user/d9c72e40-0ed0-43d6-b9db-5312ab7bf6b2.svg" alt="Total time coded" /></a>
+    <a href="https://wakatime.com/@d9c72e40-0ed0-43d6-b9db-5312ab7bf6b2"><img src="https://wakatime.com/badge/user/d9c72e40-0ed0-43d6-b9db-5312ab7bf6b2.svg" alt="Total time coded" /></a>&emsp;
+    <!-- pgp -->
+    <a href="https://keys.openpgp.org/search?q=0E5376E88F0068BC1F5A81F0B3F375C87842CDBF"><img src="https://img.shields.io/badge/PGP-0xB3F375C87842CDBF-blue" alt="PGP Key" /></a>
 
   </div>
 
@@ -53,6 +55,33 @@
 <p>&emsp;&emsp;热爱计算机科学和 IT 互联网事业，希望能成为一名优秀的开发者。</p>
 <p>&emsp;&emsp;我们正在让这个世界变得更加美好，通过代码的重复使用和延展构建完美体系。</p>
 <p>&emsp;&emsp;<strong>We're making the world a better place. Through constructing elegant hierarchies for maximum code reuse and extensibility.</strong></p>
+
+<details>
+<summary>🔐 PGP Public Key</summary>
+
+<br/>
+
+**Fingerprint** (Ed25519 · expires 2029-11-07)
+
+```text
+0E53 76E8 8F00 68BC 1F5A 81F0 B3F3 75C8 7842 CDBF
+```
+
+**Import**
+
+```bash
+curl -sL https://github.com/DamnQuan.gpg | gpg --import
+```
+
+**Keyserver** — [keys.openpgp.org](https://keys.openpgp.org/search?q=0E5376E88F0068BC1F5A81F0B3F375C87842CDBF)
+
+**Verify commit signatures**
+
+```bash
+git log --show-signature
+```
+
+</details>
 
 </td></tr>
 
