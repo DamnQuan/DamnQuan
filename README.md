@@ -125,48 +125,48 @@ Sunday                   203 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   37.56 % 
-Go                       1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-Swift                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-PHP                      57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
-Less                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Other                    4 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
+Go                       1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Swift                    1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+PHP                      57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+Less                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 6 mins       █████████████████████░░░░   83.77 % 
-Opencode Cli             1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
-OpenCode                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+VS Code                  9 hrs 35 mins       ████████████████████░░░░░   81.66 % 
+Opencode Cli             1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+OpenCode                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
 
 💻 Operating System: 
-Windows                  13 hrs 16 mins      █████████████████████████   100.00 % 
+Windows                  11 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 39 mins (95.42%)
+⏱ AI Coding Time: 11 hrs 7 mins (94.8%)
 
-✍️ 7,743 lines written by AI, 16 lines written by hand (99.79% AI-written)
+✍️ 4,937 lines written by AI, 17 lines written by hand (99.66% AI-written)
 
-🔤 15,820,483 Input Tokens, 2,130,188 Output Tokens
+🔤 13,216,599 Input Tokens, 1,940,015 Output Tokens
 
-💵 $1876.62 Estimated AI Cost This Week
+💵 $1547.50 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 201 AI Prompts
+🧠 23 AI Sessions, 191 AI Prompts
 
-ZCode                    3,646 lines         ██████████████░░░░░░░░░░░   54.59 % 
-Vscode                   3,033 lines         ███████████░░░░░░░░░░░░░░   45.41 % 
+ZCode                    2,743 lines         ██████████████░░░░░░░░░░░   55.56 % 
+Vscode                   2,194 lines         ███████████░░░░░░░░░░░░░░   44.44 % 
 Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.79% of written lines came from AI
-📝 Concise Prompter — average 399 characters per prompt
+🤖 AI-Driven — 99.66% of written lines came from AI
+📝 Concise Prompter — average 418 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.26% of changed lines were hand-edited
+🚀 High AI Trust — 0.42% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 14:14:48 UTC
+ Last Updated on 11/12/2026 14:50:24 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
