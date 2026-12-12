@@ -101,21 +101,21 @@ git log --show-signature
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                39 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
-🌆 Daytime                199 commits         ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
-🌃 Evening                463 commits         ██████████████░░░░░░░░░░░   56.05 % 
-🌙 Night                  125 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+🌞 Morning                39 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+🌆 Daytime                199 commits         ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+🌃 Evening                466 commits         ██████████████░░░░░░░░░░░   56.21 % 
+🌙 Night                  125 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   159 commits         █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
-Tuesday                  64 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
-Wednesday                77 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
-Thursday                 60 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-Friday                   106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-Saturday                 157 commits         █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-Sunday                   203 commits         ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
+Monday                   159 commits         █████░░░░░░░░░░░░░░░░░░░░   19.18 % 
+Tuesday                  64 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Wednesday                77 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+Thursday                 63 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
+Friday                   106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
+Saturday                 157 commits         █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
+Sunday                   203 commits         ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
 ```
 
 
@@ -125,48 +125,48 @@ Sunday                   203 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   35.81 % 
-Go                       1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
-Swift                    1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-PHP                      57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
-Less                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
+Other                    4 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   39.15 % 
+Go                       1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+Swift                    1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+PHP                      57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+Less                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 35 mins       ████████████████████░░░░░   81.66 % 
-Opencode Cli             1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-OpenCode                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
+VS Code                  8 hrs 24 mins       ████████████████████░░░░░   79.62 % 
+Opencode Cli             1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+OpenCode                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
 
 💻 Operating System: 
-Windows                  11 hrs 44 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 7 mins (94.8%)
+⏱ AI Coding Time: 10 hrs 13 mins (96.82%)
 
-✍️ 4,937 lines written by AI, 17 lines written by hand (99.66% AI-written)
+✍️ 4,178 lines written by AI, 2 lines written by hand (99.95% AI-written)
 
-🔤 13,216,599 Input Tokens, 1,940,015 Output Tokens
+🔤 7,883,503 Input Tokens, 1,842,974 Output Tokens
 
-💵 $1547.50 Estimated AI Cost This Week
+💵 $1362.01 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 191 AI Prompts
+🧠 20 AI Sessions, 176 AI Prompts
 
-ZCode                    2,743 lines         ██████████████░░░░░░░░░░░   55.56 % 
-Vscode                   2,194 lines         ███████████░░░░░░░░░░░░░░   44.44 % 
+Vscode                   2,192 lines         █████████████░░░░░░░░░░░░   52.47 % 
+ZCode                    1,986 lines         ████████████░░░░░░░░░░░░░   47.53 % 
 Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.66% of written lines came from AI
-📝 Concise Prompter — average 418 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.42% of changed lines were hand-edited
+🤖 AI-Driven — 99.95% of written lines came from AI
+📝 Concise Prompter — average 450 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.14% of changed lines were hand-edited
 ```
 
 
- Last Updated on 11/12/2026 14:50:24 UTC
+ Last Updated on 12/12/2026 14:38:45 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
