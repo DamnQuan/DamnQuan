@@ -125,47 +125,46 @@ Sunday                   227 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   34.34 % 
-Image (png)              1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-Go                       1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-C++                      1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
-Python                   54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Other                    2 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   28.93 % 
+Go                       1 hr 13 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
+C++                      1 hr 8 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+Python                   54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+Markdown                 45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 28 mins       █████████████████░░░░░░░░   68.84 % 
-ZCode                    2 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   31.16 % 
+VS Code                  5 hrs 34 mins       ███████████████████░░░░░░   74.94 % 
+ZCode                    1 hr 51 mins        ██████░░░░░░░░░░░░░░░░░░░   25.06 % 
 
 💻 Operating System: 
-Windows                  9 hrs 23 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 18 mins (99.14%)
+⏱ AI Coding Time: 7 hrs 21 mins (98.92%)
 
 ✍️ 11,569 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 10,627,703 Input Tokens, 1,347,927 Output Tokens
+🔤 9,270,884 Input Tokens, 1,183,620 Output Tokens
 
-💵 $1766.17 Estimated AI Cost This Week
+💵 $1495.15 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 84 AI Prompts
+🧠 9 AI Sessions, 68 AI Prompts
 
 ZCode                    9,937 lines         █████████████████████░░░░   84.94 % 
 GLM                      946 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
 Vscode                   816 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
-Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📝 Concise Prompter — average 222 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 255 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.17% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 06:55:51 UTC
+ Last Updated on 30/12/2026 05:59:10 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
